@@ -1,0 +1,16 @@
+{
+  "title": "数据结构课件-p1-2",
+  "slug": "数据结构课件-p1-2",
+  "source_file": "knowledge-base\\00_sources\\数据结构课件-p1-2.pptx",
+  "stored_original": "knowledge-base\\00_sources\\数据结构课件-p1-2\\original\\数据结构课件-p1-2.pptx",
+  "extension": ".pptx",
+  "sha256": "1bfd91d19c374e55674903cc62bc4a6ddb171123ba59ec5da89b15d27504ad9e",
+  "parse_engine": "markitdown",
+  "parse_version": "buzi-v0.1",
+  "parsed_at": "2026-05-12T04:56:57.490445+00:00",
+  "outputs": {
+    "source_md": "knowledge-base\\00_sources\\数据结构课件-p1-2\\source.md",
+    "summary_md": "knowledge-base\\00_sources\\数据结构课件-p1-2\\summary.md",
+    "metadata_json": "knowledge-base\\00_sources\\数据结构课件-p1-2\\metadata.json"
+  }
+}
