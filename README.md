@@ -1,6 +1,6 @@
 # Buzi OpenCode Kit v0.1
 
-这是一个用于 Buzi 教师个人知识库的 OpenCode agent + skill 模板。
+Buzi 教师个人知识库系统的 agent + skill 开发项目。
 
 ## 结构
 
@@ -21,14 +21,6 @@
     buzi-doc-generator/
       SKILL.md
       scripts/generate_document.py
-
-knowledge-base/
-  00_sources/
-  10_assets/
-  20_knowledge/
-  30_memory/
-  40_generation/
-  index/
 ```
 
 ## 安装依赖

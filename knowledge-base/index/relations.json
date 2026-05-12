@@ -1,7 +1,0 @@
-{
-  "version": "buzi-v0.1",
-  "updated_at": "2026-05-12T05:01:20.012317+00:00",
-  "note": "v0.1 uses file-level relations only; semantic relations can be added later.",
-  "document_count": 1,
-  "knowledge_count": 4
-}
