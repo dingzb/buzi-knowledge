@@ -55,6 +55,15 @@ knowledge-base/
   buzi.db           SQLite 数据库，记录源文件、知识、生成的时间等信息
 ```
 
+## 知识库查询
+
+当需要了解知识库中已有内容时，必须优先使用索引和数据库，禁止扫描整个目录：
+
+1. 查阅 `buzi.db`（sources / knowledge / generations 表）获取元数据和统计信息
+2. 查阅 `index/documents.json`、`knowledge.json`、`relations.json` 获取结构化索引
+3. **禁止**使用 glob/list 全量扫描 `knowledge-base/` 目录
+4. 仅在需要深入阅读具体知识内容时，才按照 index 中记录的路径读取对应文件
+
 ## 重要边界
 
 - `00_sources` 存放从外部路径拷贝的源文件（时间戳命名，如 `20260512T143022.pptx`），用户不应直接在这里传文件。
@@ -65,6 +74,7 @@ knowledge-base/
 - `buzi.db` 记录每次操作的完整信息（源文件导入、知识构建、文档生成的时间等）。
 - 不要直接覆盖已有知识文件，除非用户明确要求。
 - 修改文件前先检查现有内容。
+- 查询知识库时应使用 buzi.db 和 index/*.json，不要直接遍历 knowledge-base/ 文件系统。
 - 如果某个 skill 缺失或脚本不可运行，应明确报告，不要凭空伪造结果。
 
 ## 输出要求
